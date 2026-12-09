@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OFAC SDN Crypto Addresses</title>
+<style>body{font:15px/1.5 system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 16px;color:#222}code{background:#f2f2f2;padding:1px 4px;border-radius:3px}td,th{padding:4px 12px;text-align:left}a{color:#0645ad}</style></head>
+<body><h1>OFAC SDN crypto addresses</h1>
+<p>EVM, TRON and BTC addresses parsed from the OFAC <a href="https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.XML">SDN.XML</a>. Refreshed every 6 hours by GitHub Actions.</p>
+<table id="t"><tr><th>List</th><th>Count</th></tr></table>
+<p id="m">Loading…</p>
+<p>Files: <a href="evm.txt">evm.txt</a> · <a href="tron.txt">tron.txt</a> · <a href="btc.txt">btc.txt</a> · <a href="addresses.json">addresses.json</a> (with entity + program) · <a href="rejected.json">rejected.json</a> · <a href="meta.json">meta.json</a></p>
+<script>
+fetch("meta.json",{cache:"no-store"}).then(r=>r.json()).then(m=>{
+  const t=document.getElementById("t");
+  for(const [k,v] of Object.entries(m.counts||{})){const r=t.insertRow();r.insertCell().innerHTML=`<a href="${k}.txt">${k.toUpperCase()}</a>`;r.insertCell().textContent=v;}
+  document.getElementById("m").textContent=`OFAC publish date: ${m.ofac_publish_date} · last run: ${m.last_run_utc} UTC`;
+}).catch(()=>{document.getElementById("m").textContent="Could not load meta.json";});
+</script></body></html>
