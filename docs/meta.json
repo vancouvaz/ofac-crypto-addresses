@@ -1,12 +1,12 @@
 {
   "source": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.XML",
-  "ofac_publish_date": "12/09/2026",
-  "sdn_entries": 19633,
+  "ofac_publish_date": "12/10/2026",
+  "sdn_entries": 19635,
   "counts": {
     "evm": 127,
     "tron": 353,
     "btc": 534
   },
   "rejected": 1,
-  "last_run_utc": "2026-12-09T17:22:09+00:00"
+  "last_run_utc": "2026-12-11T05:50:47+00:00"
 }
