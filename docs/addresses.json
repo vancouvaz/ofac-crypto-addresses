@@ -7529,9 +7529,9 @@
   "chain": "evm",
   "address": "0x4f47bc496083c727c5fbe3ce9cdf2b0f6496270c",
   "labels": [
-   "ETH",
    "ARB",
-   "BSC"
+   "BSC",
+   "ETH"
   ],
   "sdn_uid": "42498",
   "name": "Hyon Sop SIM",
@@ -8080,9 +8080,9 @@
   "chain": "evm",
   "address": "0x983a81ca6fb1e441266d2fbcb7d8e530ac2e05a2",
   "labels": [
+   "ETH",
    "USDT",
-   "USDC",
-   "ETH"
+   "USDC"
   ],
   "sdn_uid": "45314",
   "name": "VALERIAN LABS, INC.",
