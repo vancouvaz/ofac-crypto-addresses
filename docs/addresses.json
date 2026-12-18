@@ -7529,9 +7529,9 @@
   "chain": "evm",
   "address": "0x4f47bc496083c727c5fbe3ce9cdf2b0f6496270c",
   "labels": [
+   "ETH",
    "ARB",
-   "BSC",
-   "ETH"
+   "BSC"
   ],
   "sdn_uid": "42498",
   "name": "Hyon Sop SIM",
@@ -8080,9 +8080,9 @@
   "chain": "evm",
   "address": "0x983a81ca6fb1e441266d2fbcb7d8e530ac2e05a2",
   "labels": [
-   "ETH",
    "USDT",
-   "USDC"
+   "USDC",
+   "ETH"
   ],
   "sdn_uid": "45314",
   "name": "VALERIAN LABS, INC.",
@@ -8405,8 +8405,8 @@
   "chain": "evm",
   "address": "0xd882cfc20f52f2599d84b8e8d58c7fb62cfe344b",
   "labels": [
-   "ETH",
-   "ETC"
+   "ETC",
+   "ETH"
   ],
   "sdn_uid": "29585",
   "name": "Dmitrii KARASAVIDI",
